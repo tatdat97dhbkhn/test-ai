@@ -8,6 +8,8 @@ Repository này là một dự án tối giản dùng để kiểm thử khả n
 
 Clone hoặc mở repository để thực hiện các task kiểm thử. Hiện tại dự án chưa có quy trình build, dependency hoặc lệnh chạy ứng dụng cụ thể.
 
+Ứng dụng đã được chạy và có thể truy cập tại cổng `8083` qua địa chỉ `http://localhost:8083`.
+
 ## Mục đích kiểm thử
 
 Repository có thể được sử dụng để kiểm tra các task như:
