@@ -6,7 +6,13 @@ Repository này là một dự án tối giản dùng để kiểm thử khả n
 
 ## Cách sử dụng
 
-Clone hoặc mở repository để thực hiện các task kiểm thử. Hiện tại dự án chưa có quy trình build, dependency hoặc lệnh chạy ứng dụng cụ thể.
+Clone hoặc mở repository để thực hiện các task kiểm thử. Chạy ứng dụng bằng lệnh `go run .`; server lắng nghe tại cổng `8083`.
+
+API `GET http://localhost:8083/info` trả về:
+
+```text
+This is a demo repository.
+```
 
 ## Mục đích kiểm thử
 
