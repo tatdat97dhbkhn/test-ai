@@ -10,6 +10,16 @@ Clone hoặc mở repository để thực hiện các task kiểm thử. Hiện 
 
 Ứng dụng đã được chạy và có thể truy cập tại cổng `8083` qua địa chỉ `http://localhost:8083`.
 
+## API
+
+### `GET /info`
+
+Trả về thông tin xác nhận đây là repository demo:
+
+```json
+{"message":"This is a demo repository"}
+```
+
 ## Mục đích kiểm thử
 
 Repository có thể được sử dụng để kiểm tra các task như:
